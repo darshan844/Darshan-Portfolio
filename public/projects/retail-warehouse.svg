@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#121212"/>
+  <rect x="40" y="40" width="720" height="420" rx="18" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="60" y="90" fill="#4F8CFF" font-family="system-ui" font-size="14" font-weight="500">DATA WAREHOUSE</text>
+  <rect x="60" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.3)" stroke-width="1"/>
+  <text x="80" y="148" fill="#A1A1AA" font-family="system-ui" font-size="12">Bronze Layer</text>
+  <rect x="240" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.3)" stroke-width="1"/>
+  <text x="265" y="148" fill="#A1A1AA" font-family="system-ui" font-size="12">Silver Layer</text>
+  <rect x="420" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.5)" stroke-width="1"/>
+  <text x="450" y="148" fill="#FFFFFF" font-family="system-ui" font-size="12">Gold Layer</text>
+  <line x1="200" y1="140" x2="240" y2="140" stroke="#4F8CFF" stroke-width="1.5" opacity="0.5"/>
+  <line x1="380" y1="140" x2="420" y2="140" stroke="#4F8CFF" stroke-width="1.5" opacity="0.5"/>
+  <rect x="60" y="220" width="680" height="200" rx="12" fill="#0F0F0F" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <polyline points="80,380 140,320 200,340 260,280 320,300 380,250 440,270 500,220 560,240 620,200 680,180" stroke="#4F8CFF" stroke-width="2" fill="none" opacity="0.6"/>
+  <text x="60" y="460" fill="#A1A1AA" font-family="system-ui" font-size="13">50M+ daily transactions · 200+ stores · 12min report latency</text>
+</svg>
