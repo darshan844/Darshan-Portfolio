@@ -6,7 +6,7 @@ export const achievements: Achievement[] = [
     issuer: "Amazon Web Services",
     year: "2025",
     description:
-      "Certified in building, training, deploying, and operating ML solutions on AWS—covering data prep, model development, deployment, and the ongoing MLOps side of keeping models healthy in production.",
+      "Certified in building, training, deploying, and operating ML solutions on AWS covering data prep, model development, deployment, and the ongoing MLOps side of keeping models healthy in production.",
   },
   {
     title: "FreightVoice — Finalist, Y-Combinator Voice Agents Hackathon",
@@ -20,7 +20,7 @@ export const achievements: Achievement[] = [
     issuer: "Google DeepMind & InstaLilly",
     year: "2026",
     description:
-      "Built an edge-native computer vision system that detects incidents across 15+ video streams entirely on-device using YOLOv8, LSTM, and CNN models—no cloud required.",
+      "Built an edge-native computer vision system that detects incidents across 15+ video streams entirely on-device using YOLOv8, LSTM, and CNN models no cloud required.",
   },
   {
     title: "Patent Filed — Quantum Algorithms for Machine Learning",

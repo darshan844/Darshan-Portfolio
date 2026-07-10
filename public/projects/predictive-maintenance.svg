@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#121212"/>
+  <rect x="40" y="40" width="720" height="420" rx="18" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="60" y="90" fill="#4F8CFF" font-family="system-ui" font-size="14" font-weight="500">PREDICTIVE MAINTENANCE</text>
+  <rect x="60" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.3)" stroke-width="1"/>
+  <text x="80" y="148" fill="#A1A1AA" font-family="system-ui" font-size="12">Sensor Data</text>
+  <rect x="240" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.3)" stroke-width="1"/>
+  <text x="262" y="148" fill="#A1A1AA" font-family="system-ui" font-size="12">XGBoost Model</text>
+  <rect x="420" y="110" width="140" height="60" rx="12" fill="#0F0F0F" stroke="rgba(79,140,255,0.5)" stroke-width="1"/>
+  <text x="445" y="148" fill="#FFFFFF" font-family="system-ui" font-size="12">RUL Prediction</text>
+  <line x1="200" y1="140" x2="240" y2="140" stroke="#4F8CFF" stroke-width="1.5" opacity="0.5"/>
+  <line x1="380" y1="140" x2="420" y2="140" stroke="#4F8CFF" stroke-width="1.5" opacity="0.5"/>
+  <rect x="60" y="220" width="680" height="200" rx="12" fill="#0F0F0F" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <polyline points="80,240 140,260 200,255 260,300 320,290 380,340 440,330 500,370 560,360 620,395 680,385" stroke="#4F8CFF" stroke-width="2" fill="none" opacity="0.6"/>
+  <circle cx="680" cy="385" r="5" fill="#FF6B6B"/>
+  <text x="60" y="460" fill="#A1A1AA" font-family="system-ui" font-size="13">NASA C-MAPSS dataset · Healthy / Warning / Critical health status · FastAPI + Streamlit</text>
+</svg>

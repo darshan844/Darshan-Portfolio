@@ -193,6 +193,126 @@ export const projects: Project[] = [
       "Support a wider range of edge hardware to bring the cost down",
     ],
   },
+  {
+    slug: "predictive-maintenance-system",
+    title: "AI Predictive Maintenance Platform",
+    tagline: "Forecasting when a machine will fail, before it does",
+    description:
+      "An end-to-end ML system that predicts Remaining Useful Life (RUL) for industrial equipment using the NASA C-MAPSS turbofan dataset, served through a FastAPI backend and an interactive Streamlit dashboard.",
+    image: "/projects/predictive-maintenance.svg",
+    technologies: [
+      "Python",
+      "XGBoost",
+      "Scikit-Learn",
+      "Pandas",
+      "FastAPI",
+      "Streamlit",
+      "Plotly",
+    ],
+    github: "https://github.com/darshan844/Predictive-Maintenance-System",
+    featured: true,
+    problem:
+      "Unplanned equipment failure is expensive and hard to see coming from raw sensor readings alone. Maintenance teams typically react to breakdowns instead of anticipating them, because turning noisy multivariate sensor data into a trustworthy failure forecast is genuinely hard.",
+    solution:
+      "I built a full ML pipeline on the NASA C-MAPSS turbofan degradation dataset that predicts Remaining Useful Life from live sensor inputs, wrapped it in a FastAPI REST service, and put an interactive Streamlit dashboard on top that classifies machine health as Healthy, Warning, or Critical.",
+    challenges: [
+      "Engineering features from noisy, multivariate time-series sensor data that actually predict degradation",
+      "Tuning an XGBoost model that generalizes across different engine units rather than memorizing one",
+      "Turning a raw RUL number into a health status and recommendation a non-technical operator can act on",
+    ],
+    results: [
+      "Delivered real-time RUL predictions from live sensor inputs through a REST API",
+      "Built a three-tier health classification (Healthy/Warning/Critical) that turns a regression output into an actionable signal",
+      "Shipped an interactive dashboard with health-index visualization and maintenance recommendations",
+    ],
+    overview:
+      "This project walks the full data science lifecycle on the classic C-MAPSS turbofan dataset: preprocessing, feature engineering, model training, and deployment. The goal wasn't just a notebook with a good RMSE—it was a system someone could actually query and look at.",
+    architecture:
+      "Sensor readings flow through a preprocessing and feature-engineering stage before hitting an XGBoost regression model that outputs Remaining Useful Life. A FastAPI service exposes predictions over REST, and a Streamlit dashboard consumes that API to render health status, trend charts, and recommendations.",
+    implementation:
+      "I used Pandas and NumPy for preprocessing and feature engineering over the C-MAPSS sensor channels, trained and tuned XGBoost with Scikit-Learn utilities, and exposed predictions through FastAPI with Uvicorn. The Streamlit front end calls that API and renders health index gauges and Plotly/Matplotlib charts so predictions are legible at a glance.",
+    engineeringDecisions: [
+      "Chose XGBoost over deep sequence models for a strong accuracy-to-simplicity ratio on tabular sensor features",
+      "Separated the model-serving API (FastAPI) from the dashboard (Streamlit) so either can evolve independently",
+      "Mapped raw RUL predictions to a three-tier health status so the output is immediately actionable, not just a number",
+    ],
+    metrics: [
+      { label: "Dataset", value: "NASA C-MAPSS" },
+      { label: "Health Tiers", value: "3" },
+      { label: "Serving", value: "REST API" },
+      { label: "Dashboard", value: "Real-time" },
+    ],
+    lessonsLearned: [
+      "Feature engineering on sensor time-series matters more than model choice for this kind of RUL problem",
+      "A prediction is only useful once it's translated into a status and a recommendation",
+      "Splitting the model API from the dashboard makes both easier to test and to demo",
+    ],
+    futureImprovements: [
+      "Add SHAP-based explainability so operators can see which sensors are driving a prediction",
+      "Integrate live IoT sensor streams instead of batch dataset inputs",
+      "Add alerting so a Critical status pages the maintenance team automatically",
+    ],
+  },
+  {
+    slug: "healthcare-claims-fraud-detection",
+    title: "Healthcare Claims Fraud Detection",
+    tagline: "Spotting the super-billers hiding in Medicare/Medicaid networks",
+    description:
+      "A fraud detection system that combines anomaly detection with graph analytics to flag suspicious billing patterns and high-risk providers across Medicare/Medicaid claims networks.",
+    image: "/projects/healthcare-fraud-detection.svg",
+    technologies: [
+      "Python",
+      "FastAPI",
+      "Scikit-Learn",
+      "Isolation Forest",
+      "NetworkX",
+      "React",
+      "Vite",
+    ],
+    github: "https://github.com/darshan844/Healthcare-Claims-Fraud-Detection-",
+    featured: true,
+    problem:
+      "Fraudulent healthcare billing rarely looks like a single bad claim—it shows up as a pattern across many claims and providers. Anomaly detection alone misses coordinated behavior, and relationship data alone misses statistically unusual billing, so neither approach caught fraud reliably on its own.",
+    solution:
+      "I combined Isolation Forest anomaly detection over billing features with NetworkX graph analysis of the provider-member network, blending the two into a single fraud score (60% anomaly, 40% graph centrality) that surfaces high-risk providers, and exposed it through a FastAPI backend with a React dashboard.",
+    challenges: [
+      "Balancing anomaly detection and graph centrality into one fraud score that ranks providers meaningfully",
+      "Identifying 'super-biller' providers from network structure rather than individual claim features alone",
+      "Building a pipeline that goes from raw claims data to a queryable risk score without manual steps",
+    ],
+    results: [
+      "Built a combined fraud-scoring formula (60% anomaly detection + 40% graph centrality) for provider risk ranking",
+      "Delivered real-time provider risk lookups through a FastAPI REST endpoint with Swagger docs",
+      "Shipped a React dashboard with KPI cards, risk-distribution charts, and provider search",
+    ],
+    overview:
+      "Healthcare fraud tends to hide in the relationships between providers and members, not just in any single claim. This project pairs classic anomaly detection with graph analytics of the billing network to catch both the statistically odd claim and the provider quietly acting as a hub for suspicious activity.",
+    architecture:
+      "Claims data is ingested and feature-engineered, then scored two ways: Isolation Forest flags statistically anomalous billing patterns, while NetworkX builds a provider-member graph and computes centrality to find network hubs. The two scores combine into a single fraud score served via FastAPI, with a Vite/React dashboard for exploration.",
+    implementation:
+      "The pipeline ingests and cleans claims data, engineers billing features, and runs Isolation Forest for anomaly scoring. In parallel, NetworkX constructs the provider-member relationship graph and computes centrality measures to surface super-billers. A weighted formula (60% anomaly, 40% centrality) produces the final risk tier (HIGH/MEDIUM/LOW), exposed through FastAPI endpoints and rendered in a React + Tailwind + Recharts dashboard.",
+    engineeringDecisions: [
+      "Combined anomaly detection with graph analytics instead of relying on either alone, since fraud shows up in both individual claims and network structure",
+      "Weighted the fraud score 60/40 toward anomaly detection to keep it sensitive to individually unusual claims while still factoring in network position",
+      "Split the system into a FastAPI service and a separate React frontend so the scoring pipeline could be automated independently of the UI",
+    ],
+    metrics: [
+      { label: "Detection Approach", value: "Anomaly + Graph" },
+      { label: "Score Weighting", value: "60/40" },
+      { label: "Risk Tiers", value: "3" },
+      { label: "Serving", value: "REST API" },
+    ],
+    lessonsLearned: [
+      "Fraud detection improves a lot once you look at relationships between entities, not just row-level features",
+      "A single blended score is easier for a non-technical reviewer to act on than two separate model outputs",
+      "Containerizing the pipeline early made it much easier to hand off and reproduce",
+    ],
+    futureImprovements: [
+      "Add a supervised layer trained on confirmed fraud cases to complement the unsupervised scoring",
+      "Expand graph features with temporal analysis to catch fraud rings as they form",
+      "Add case-management workflow so flagged providers can be tracked through investigation",
+    ],
+  },
 ];
 
 export function getProject(slug: string): Project | undefined {
