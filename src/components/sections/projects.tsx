@@ -14,7 +14,7 @@ export function ProjectsSection() {
   const featured = projects.filter((p) => p.featured);
 
   return (
-    <section id="projects" className="py-32 bg-secondary/20">
+    <section id="projects" className="py-14 bg-secondary/20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Projects"
@@ -22,7 +22,7 @@ export function ProjectsSection() {
           description="Production systems that solve real problems — from data warehouses to AI voice agents."
         />
 
-        <div className="space-y-24">
+        <div className="space-y-12">
           {featured.map((project, i) => (
             <motion.article
               key={project.slug}
@@ -94,7 +94,7 @@ export function ProjectsSection() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
+        <div className="mt-10 text-center">
           <Link
             href="/projects"
             className="inline-flex items-center gap-2 text-sm text-accent transition-colors hover:text-hover-accent"

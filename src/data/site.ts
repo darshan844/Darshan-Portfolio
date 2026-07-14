@@ -10,7 +10,6 @@ export const siteConfig = {
   github: "https://github.com/darshan844",
   linkedin: "https://www.linkedin.com/in/deshmukhdarshan/",
   twitter: "https://twitter.com/darshan8446333",
-  resumeUrl: "/resume/Darshan_Deshmukh_Resume.pdf",
   roles: [
     "AI Engineer",
     "Machine Learning Engineer",
@@ -28,7 +27,7 @@ Recently I have completed my Master's in Computer Science from University of Col
 
 At Tech Mahindra I built a multi-agent system on Google Gemini, Vertex AI, and FastAPI that helped engineers triage telecom faults—pushing categorization accuracy from 78% to 92% and cutting retrieval latency from 2.2s to 1.2s. Before that, at Elite Softwares, I spent almost three years building an analytics and workflow-automation platform used by 50+ clients, touching everything from the React frontend to PostgreSQL to the CI/CD that shipped it.
 
-I like working across the whole stack of an AI product from model choice and prompt design to vector search, observability, and the pipelines that keep it all running. I'm most useful when a problem needs someone who's comfortable with both the math and the infrastructure.,
+I like working across the whole stack of an AI product from model choice and prompt design to vector search, observability, and the pipelines that keep it all running. I'm most useful when a problem needs someone who's comfortable with both the math and the infrastructure.`,
   },
   nav: [
     { label: "Home", href: "/" },

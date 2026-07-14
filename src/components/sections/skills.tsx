@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export function SkillsSection() {
   return (
-    <section id="skills" className="py-32">
+    <section id="skills" className="py-14">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Skills"

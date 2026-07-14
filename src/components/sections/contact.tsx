@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, MapPin, FileDown, Copy, Check } from "lucide-react";
+import { Mail, MapPin, Copy, Check } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons/social";
 import { siteConfig } from "@/data/site";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -55,7 +55,7 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-32 bg-secondary/20">
+    <section id="contact" className="py-14 bg-secondary/20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Contact"
@@ -99,11 +99,6 @@ export function ContactSection() {
               <Button variant="outline" asChild>
                 <a href={siteConfig.linkedin} target="_blank" rel="noopener noreferrer">
                   <LinkedInIcon className="h-4 w-4" /> LinkedIn
-                </a>
-              </Button>
-              <Button variant="outline" asChild>
-                <a href={siteConfig.resumeUrl} download>
-                  <FileDown className="h-4 w-4" /> Resume
                 </a>
               </Button>
             </div>

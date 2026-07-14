@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FileDown, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/icons/social";
 import { siteConfig } from "@/data/site";
 import { useScroll } from "@/hooks/use-scroll";
@@ -63,11 +63,6 @@ export function Navbar() {
               <LinkedInIcon className="h-4 w-4" />
             </a>
           </Button>
-          <Button variant="ghost" size="icon" asChild>
-            <a href={siteConfig.resumeUrl} download aria-label="Download resume">
-              <FileDown className="h-4 w-4" />
-            </a>
-          </Button>
           <ThemeToggle />
         </div>
 
@@ -110,11 +105,6 @@ export function Navbar() {
                 <Button variant="outline" size="sm" asChild className="flex-1">
                   <a href={siteConfig.github} target="_blank" rel="noopener noreferrer">
                     <GitHubIcon className="h-4 w-4" /> GitHub
-                  </a>
-                </Button>
-                <Button variant="outline" size="sm" asChild className="flex-1">
-                  <a href={siteConfig.resumeUrl} download>
-                    <FileDown className="h-4 w-4" /> Resume
                   </a>
                 </Button>
               </div>

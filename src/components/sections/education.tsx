@@ -7,7 +7,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export function EducationSection() {
   return (
-    <section id="education" className="py-32 bg-secondary/20">
+    <section id="education" className="py-14 bg-secondary/20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Education"
@@ -17,7 +17,7 @@ export function EducationSection() {
         <div className="relative">
           <div className="absolute left-[19px] top-0 bottom-0 w-px bg-border hidden md:block" />
 
-          <div className="space-y-12">
+          <div className="space-y-8">
             {education.map((edu, i) => (
               <motion.div
                 key={edu.institution}

@@ -17,7 +17,7 @@ export function SectionHeading({ label, title, description, className }: Section
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.5 }}
-      className={cn("mb-16", className)}
+      className={cn("mb-10", className)}
     >
       <p className="mb-3 text-sm font-medium tracking-widest text-accent uppercase">
         {label}

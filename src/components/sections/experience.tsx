@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 
 export function ExperienceSection() {
   return (
-    <section id="experience" className="py-32">
+    <section id="experience" className="py-14">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Experience"
@@ -20,7 +20,7 @@ export function ExperienceSection() {
         <div className="relative">
           <div className="absolute left-[19px] top-0 bottom-0 w-px bg-border hidden md:block" />
 
-          <div className="space-y-16">
+          <div className="space-y-8">
             {experiences.map((exp, i) => (
               <motion.div
                 key={exp.company}

@@ -97,16 +97,6 @@ export function CommandPalette() {
               >
                 GitHub Profile
               </Command.Item>
-              <Command.Item
-                value="Resume"
-                onSelect={() => {
-                  setOpen(false);
-                  window.open(siteConfig.resumeUrl, "_blank");
-                }}
-                className="flex cursor-pointer items-center gap-3 rounded-[12px] px-3 py-2.5 text-sm text-primary aria-selected:bg-accent/10 aria-selected:text-accent"
-              >
-                Download Resume
-              </Command.Item>
             </Command.Group>
           </Command.List>
         </Command>
